@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t">
+  <title id="t">Sihan: game development student and open source developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset=".55" stop-color="#1b2f6b"/>
+      <stop offset="1" stop-color="#5b2a86"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="280" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <g fill="none" stroke-width="3" stroke-linejoin="round">
+      <path d="M960 60l78 45v90l-78 45-78-45v-90z" stroke="#22d3ee"/>
+      <path d="M960 150l78-45M960 150l-78-45M960 150v90" stroke="#22d3ee" stroke-opacity=".6"/>
+      <path d="M1080 40l39 22v46l-39 22-39-22V62z" stroke="#f97316"/>
+      <path d="M1080 85l39-23M1080 85l-39-23M1080 85v45" stroke="#f97316" stroke-opacity=".6"/>
+    </g>
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" fill="#fff">
+      <text x="72" y="134" font-size="76" font-weight="700">Sihan</text>
+      <text x="74" y="210" font-size="27" fill="#dbe4ff">Game development student · Open source developer</text>
+    </g>
+    <rect x="74" y="156" width="180" height="5" rx="2.5" fill="url(#line)"/>
+  </g>
+</svg>
