@@ -9,7 +9,7 @@ I'm Sihan, a game development student in Singapore. I like gameplay code: combat
 ### Pull requests I'm working on
 
 **[nushell](https://github.com/nushell/nushell)**<br>
-[![Status of nushell pull request 20131](https://img.shields.io/github/pulls/detail/state/nushell/nushell/20131?style=flat-square&label=%2320131)](https://github.com/nushell/nushell/pull/20131) `from kdl` got slower with every key. Now about 50x faster on 4,000 keys<br>
+[![Status of nushell pull request 20131](https://img.shields.io/github/pulls/detail/state/nushell/nushell/20131?style=flat-square&label=%2320131)](https://github.com/nushell/nushell/pull/20131) `from kdl` got slower with every key. My fix is about 50x faster on 4,000 keys<br>
 [![Status of nushell pull request 20130](https://img.shields.io/github/pulls/detail/state/nushell/nushell/20130?style=flat-square&label=%2320130)](https://github.com/nushell/nushell/pull/20130) `nu -- -script.nu` refused to run scripts that start with a dash
 
 **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)**<br>
