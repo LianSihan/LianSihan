@@ -30,8 +30,8 @@ I'm Sihan, a game development student in Singapore. I like gameplay code: combat
 
 | Games | Tools | Web | Data |
 | :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=cpp,cs,unity,unreal" alt="C++, C#, Unity, Unreal Engine" height="40"> | <img src="https://skillicons.dev/icons?i=rust,c,git" alt="Rust, C, Git" height="40"> | <img src="https://skillicons.dev/icons?i=js,react,html,css" alt="JavaScript, React, HTML, CSS" height="40"> | <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" height="40"> |
-| C++, C#, HLSL, OpenGL | Rust, C | JavaScript, React | SQL, SQLite, PlayFab |
+| <img src="https://skillicons.dev/icons?i=cpp,cs,unity,unreal" alt="C++, C#, Unity, Unreal Engine" height="40"> | <img src="https://skillicons.dev/icons?i=rust,c,git" alt="Rust, C, Git" height="40"> | <img src="https://skillicons.dev/icons?i=js,react,html,css" alt="JavaScript, React, HTML, CSS" height="40"> | <img src="sqlserver.svg" alt="Microsoft SQL Server" height="40"> <img src="https://skillicons.dev/icons?i=supabase,sqlite" alt="Supabase, SQLite" height="40"> |
+| C++, C#, HLSL, OpenGL | Rust, C | JavaScript, React | SQL Server, Supabase, SQLite, PlayFab |
 
 ### Fixes I'm working on
 
