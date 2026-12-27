@@ -8,7 +8,7 @@ I'm most interested in gameplay programming: combat, boss AI, cameras and shader
 
 ## Open source
 
-| Project | What I worked on | |
+| Project | What I worked on | Pull&nbsp;requests |
 | --- | --- | --- |
 | [nushell](https://github.com/nushell/nushell)<br>Shell, Rust | Made table and record commands faster on large data. Fixed a parser [hang on unclosed brackets](https://github.com/nushell/nushell/pull/20158) and a [crash on deeply nested code](https://github.com/nushell/nushell/pull/20159). | [![Merged pull requests in nushell/nushell](https://img.shields.io/github/issues-search/nushell/nushell?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/nushell/nushell/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics)<br>Physics engine, C++ | Fixed [fast mirrored objects passing through walls](https://github.com/jrouwe/JoltPhysics/pull/2327), [soft joint limits turning hard](https://github.com/jrouwe/JoltPhysics/pull/2326) and [characters pushing objects they should not](https://github.com/jrouwe/JoltPhysics/pull/2322). | [![Merged pull requests in jrouwe/JoltPhysics](https://img.shields.io/github/issues-search/jrouwe/JoltPhysics?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/jrouwe/JoltPhysics/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
