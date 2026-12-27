@@ -1,44 +1,32 @@
-<a href="https://liansihan.github.io/#tour"><img src="bus.gif" alt="A green double-decker bus drives off an island, pops up on a giant rubber duck and sails to the next one" width="100%"></a>
+# Hi, I'm Sihan
 
-**My portfolio is a bus you can drive, and it floats on a rubber duck. [Take the bus](https://liansihan.github.io/#tour)** or [read it like a normal page](https://liansihan.github.io/).
+I'm a game developer in Singapore, studying Game Development & Technology at Nanyang Polytechnic.
 
-I'm Sihan, a game development student in Singapore. I like gameplay code: combat, boss AI, cameras, shaders. When I'm not making games I send fixes to open source tools.
+I'm most interested in gameplay programming: combat, boss AI, cameras and shaders. I also contribute to open source, mostly bug fixes and performance work in Rust, C and C++.
 
-### My games
+[LinkedIn](https://linkedin.com/in/liansihan) · [itch.io](https://dedswet.itch.io) · [Portfolio](https://liansihan.github.io)
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://cottonoun.itch.io/lights-camera-fight"><img src="https://liansihan.github.io/assets/img/stop-lights-camera-fight.webp" alt="A cardboard monster movie set on an island"></a><br>
-      <a href="https://cottonoun.itch.io/lights-camera-fight"><b>Lights, Camera, Fight!</b></a><br>
-      A kid films his own boss fights<br>Unity, C#
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://dedswet.itch.io/weeping-scarce"><img src="https://liansihan.github.io/assets/img/stop-weeping-scarce.webp" alt="A haunted house on an island"></a><br>
-      <a href="https://dedswet.itch.io/weeping-scarce"><b>Weeping Scarce</b></a><br>
-      First-person horror with statues<br>C++, OpenGL
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://dedswet.itch.io"><img src="https://liansihan.github.io/assets/img/stop-small-games.webp" alt="A giant husky and an arcade cabinet on an island"></a><br>
-      <a href="https://dedswet.itch.io"><b>Small games</b></a><br>
-      Jam games you can play right now<br>Unity, in the browser
-    </td>
-  </tr>
-</table>
+## Open source
 
-### What I use
+| Project | What I worked on | |
+| --- | --- | --- |
+| [nushell](https://github.com/nushell/nushell)<br>Shell, Rust | Made table and record commands faster on large data. Fixed a parser [hang on unclosed brackets](https://github.com/nushell/nushell/pull/20158) and a [crash on deeply nested code](https://github.com/nushell/nushell/pull/20159). | [![Merged pull requests in nushell/nushell](https://img.shields.io/github/issues-search/nushell/nushell?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/nushell/nushell/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
+| [Jolt Physics](https://github.com/jrouwe/JoltPhysics)<br>Physics engine, C++ | Fixed [fast mirrored objects passing through walls](https://github.com/jrouwe/JoltPhysics/pull/2327), [soft joint limits turning hard](https://github.com/jrouwe/JoltPhysics/pull/2326) and [characters pushing objects they should not](https://github.com/jrouwe/JoltPhysics/pull/2322). | [![Merged pull requests in jrouwe/JoltPhysics](https://img.shields.io/github/issues-search/jrouwe/JoltPhysics?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/jrouwe/JoltPhysics/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)<br>Code search for AI agents, C | Improved how it reads C++ and [Rust](https://github.com/DeusData/codebase-memory-mcp/pull/3535) code. Stopped it [rewriting the git index](https://github.com/DeusData/codebase-memory-mcp/pull/3512) when checking for changes. | [![Merged pull requests in DeusData/codebase-memory-mcp](https://img.shields.io/github/issues-search/DeusData/codebase-memory-mcp?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
+| [bat](https://github.com/sharkdp/bat)<br>File viewer, Rust | Made it [reject malformed line ranges](https://github.com/sharkdp/bat/pull/4326). | [![Merged pull requests in sharkdp/bat](https://img.shields.io/github/issues-search/sharkdp/bat?query=is%3Apr%20is%3Amerged%20author%3ALianSihan&style=flat-square&label=merged&color=8250df)](https://github.com/sharkdp/bat/pulls?q=is%3Apr%20is%3Amerged%20author%3ALianSihan) |
 
-| Games | Tools | Web | Data |
+## Games
+
+| Game | What I built | Made with |
+| --- | --- | --- |
+| [Lights, Camera, Fight!](https://cottonoun.itch.io/lights-camera-fight)<br>Boss fights in a kid's home movie, team of three | Two-phase boss AI, combat system, dialogue and audio | Unity, C# |
+| [Weeping Scarce](https://dedswet.itch.io/weeping-scarce)<br>First-person horror | First-person camera: movement, look and head bob | C++, OpenGL |
+
+I also make game jam entries, such as [Good Dog?](https://dedswet.itch.io/good-dog), [Next Stop, Auntie!](https://randomcai.itch.io/next-stop-auntie) and [Where is Dexter?](https://randomcai.itch.io/where-is-dexter)
+
+## Tools
+
+| Games | Systems | Web | Data |
 | :---: | :---: | :---: | :---: |
 | <img src="https://skillicons.dev/icons?i=cpp,cs,unity,unreal" alt="C++, C#, Unity, Unreal Engine" height="40"> | <img src="https://skillicons.dev/icons?i=rust,c,git" alt="Rust, C, Git" height="40"> | <img src="https://skillicons.dev/icons?i=js,react,html,css" alt="JavaScript, React, HTML, CSS" height="40"> | <img src="sqlserver.svg" alt="Microsoft SQL Server" height="40"> <img src="https://skillicons.dev/icons?i=supabase,sqlite" alt="Supabase, SQLite" height="40"> |
 | C++, C#, HLSL, OpenGL | Rust, C | JavaScript, React | SQL Server, Supabase, SQLite, PlayFab |
-
-### Fixes I'm working on
-
-| Project | The problem | My fix |
-| --- | --- | --- |
-| [nushell](https://github.com/nushell/nushell) | `from kdl` got slower with every key | [![Status of pull request 20131](https://img.shields.io/github/pulls/detail/state/nushell/nushell/20131?style=flat-square&label=%2320131)](https://github.com/nushell/nushell/pull/20131) |
-| [nushell](https://github.com/nushell/nushell) | Scripts that start with a dash would not run | [![Status of pull request 20130](https://img.shields.io/github/pulls/detail/state/nushell/nushell/20130?style=flat-square&label=%2320130)](https://github.com/nushell/nushell/pull/20130) |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Every command hashed its own 310 MB binary first | [![Status of pull request 3499](https://img.shields.io/github/pulls/detail/state/DeusData/codebase-memory-mcp/3499?style=flat-square&label=%233499)](https://github.com/DeusData/codebase-memory-mcp/pull/3499) |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Checking for changes rewrote your `.git/index` | [![Status of pull request 3512](https://img.shields.io/github/pulls/detail/state/DeusData/codebase-memory-mcp/3512?style=flat-square&label=%233512)](https://github.com/DeusData/codebase-memory-mcp/pull/3512) |
-| [bat](https://github.com/sharkdp/bat) | Broken line ranges like `40:++10` were accepted | [![Status of pull request 4326](https://img.shields.io/github/pulls/detail/state/sharkdp/bat/4326?style=flat-square&label=%234326)](https://github.com/sharkdp/bat/pull/4326) |
